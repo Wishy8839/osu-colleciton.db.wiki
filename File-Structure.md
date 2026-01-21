@@ -45,7 +45,7 @@ I've never really worked with binary so it was pretty trial and error until ever
 -> `int32bit` (8 hexadecimal values long)
 
 ### The actual beatmap
--> `MD5 string has`
+-> `MD5 string hash`
 
 *If it doesn't end with `0b 20` then that means its the end of the legacy osu! collection.db file*
 
