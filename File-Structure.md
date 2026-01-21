@@ -17,7 +17,9 @@ Data Type | Description
 * Int       | Number of beatmaps in collection
 * String*   | Beatmap MD5 hash. Repeated for as many beatmaps as are in the collection.
 
+# My documentations
 
+I've never really worked with binary so it was pretty trial and error until everything made sense, (had to make an ddelte a lot of osu collections) I Think if I new how binary worked in operating systems it would be a lot easier
 
 ### Colleciton version
 -> `int32bit` (8 hexadecimal values long)
