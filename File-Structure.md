@@ -1,0 +1,49 @@
+# This is orignal documentaiton
+
+## collection.db
+collection.db contains the user's beatmap collection data. This file can be transferred from one osu! installation to another. However, this will not work if the PC does not have all of the collected beatmaps installed.
+
+### collection.db format
+
+
+* Int | Version (e.g. 20150203)
+* Int | Number of collections
+
+
+Data Type | Description
+
+
+* String    | Name of Collection
+* Int       | Number of beatmaps in collection
+* String*   | Beatmap MD5 hash. Repeated for as many beatmaps as are in the collection.
+
+
+
+### Colleciton version
+-> `int32bit` (8 hexadecimal values long)
+
+### Number of collecitons you have in total
+-> `int32bit` (8 hexadecimal values long)
+
+### indication of start of new collection
+-> `0b`
+
+### How long the name of your collection is
+-> Single integer value up to `19` (2 hexadecimal values long)
+
+*probably capped at 19 because `0b 20` indicates a new beatmap*
+
+### indication of start of new collection
+-> `0b`
+
+### name of beatmap
+-> `HEXA ASCII`
+
+### Number of maps you have in an collection
+-> `int32bit` (8 hexadecimal values long)
+
+
+### indication of start of new collection
+-> `0b 20`
+
+
