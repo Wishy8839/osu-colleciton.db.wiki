@@ -44,8 +44,12 @@ I've never really worked with binary so it was pretty trial and error until ever
 ### Number of maps you have in an collection
 -> `int32bit` (8 hexadecimal values long)
 
+### The actual beatmap
+-> `MD5 string has`
+*If it doesn't end with `0b 20` then that means its the end of the legacy osu! collection.db file*
 
 ### indication of start of new collection
 -> `0b 20`
+
 
 
