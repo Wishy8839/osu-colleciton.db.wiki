@@ -46,6 +46,7 @@ I've never really worked with binary so it was pretty trial and error until ever
 
 ### The actual beatmap
 -> `MD5 string has`
+
 *If it doesn't end with `0b 20` then that means its the end of the legacy osu! collection.db file*
 
 ### indication of start of new collection
