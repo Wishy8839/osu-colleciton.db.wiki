@@ -54,3 +54,5 @@ I've never really worked with binary so it was pretty trial and error until ever
 
 
 
+<img width="1375" height="873" alt="image" src="https://github.com/user-attachments/assets/893ae928-4070-425c-8f9e-37bd7cc84b08" />
+
